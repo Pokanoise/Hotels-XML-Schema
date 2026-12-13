@@ -21,7 +21,7 @@ Live page: https://pokanoise.github.io/Hotels-XML-Schema/
   - Each error is labeled with a comment
   - It exists to prove the schema catches bad data, for example a missing phone element or a duplicated name element
 - `index.html`
-  - A plain static page that links to the XML file
+  - A small page with a toggle between the styled view and the raw XML
   - Hosted with GitHub Pages
 - `styles.css`
   - Stylesheet linked from `Hotels.xml`
