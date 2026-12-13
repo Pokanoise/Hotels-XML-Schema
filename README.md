@@ -23,6 +23,9 @@ Live page: https://pokanoise.github.io/Hotels-XML-Schema/
 - `index.html`
   - A plain static page that links to the XML file
   - Hosted with GitHub Pages
+- `styles.css`
+  - Stylesheet linked from `Hotels.xml`
+  - Renders the raw XML as a readable page of hotel cards in the browser
 
 ## What I learned
 
@@ -30,4 +33,4 @@ Designing the schema first forced clear decisions about the data. For example, p
 
 ## Tech
 
-XML · XSD · HTML · GitHub Pages
+XML · XSD · HTML · CSS · GitHub Pages
